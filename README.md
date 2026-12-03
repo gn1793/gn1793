@@ -41,4 +41,4 @@
 
 *Latest public updates across tracked projects*
 
-<p><a href="https://github.com/gn1793/AI-Usage-System-Monitor/commit/ef3673896e1e0d063e014542e3ae0e1a2b6ff691"><img src="assets/cards/activity-1.svg" width="50%" alt="01 / 2026-11-12. AI-Usage-System-Monitor. Fix OpenAI credit refresh with inactive grants. View commit ↗" /></a></p>
+<p><a href="https://github.com/gn1793/AI-Usage-System-Monitor/commit/16e1ef7a4e9b24a7eb446f837b53671760099755"><img src="assets/cards/activity-1.svg" width="50%" alt="01 / 2026-12-02. AI-Usage-System-Monitor. Refresh OpenAI credit balances in the background and color CPU usage. View commit ↗" /></a></p>

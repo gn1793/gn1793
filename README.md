@@ -41,4 +41,4 @@
 
 *Latest public updates across tracked projects*
 
-<p><a href="https://github.com/gn1793/AI-Usage-System-Monitor/commit/16e1ef7a4e9b24a7eb446f837b53671760099755"><img src="assets/cards/activity-1.svg" width="50%" alt="01 / 2026-12-02. AI-Usage-System-Monitor. Refresh OpenAI credit balances in the background and color CPU usage. View commit ↗" /></a></p>
+<p><a href="https://github.com/gn1793/AI-Usage-System-Monitor/commit/ee7cba88445bcf8e7f2ed5d2aaefab728d558bdc"><img src="assets/cards/activity-1.svg" width="50%" alt="01 / 2026-12-26. AI-Usage-System-Monitor. Refresh the native dashboard with dual quota rings and MIG activity. View commit ↗" /></a><a href="https://github.com/gn1793/CodeMonitor/commit/6802d30506fbbb3cf147ee01f6c83ffa5d9f58ae"><img src="assets/cards/activity-2.svg" width="50%" alt="02 / 2025-09-20. CodeMonitor. Update schema.py. View commit ↗" /></a></p>

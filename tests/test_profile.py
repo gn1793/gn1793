@@ -36,7 +36,7 @@ class TextRenderTests(unittest.TestCase):
         from build_readme import main
         main()
         readme = (ROOT / 'README.md').read_text(encoding='utf-8')
-        self.assertIn('assets/hero.png', readme)
+        self.assertIn('assets/readme_main.png', readme)
         self.assertIn('RNA–Ligand Pose Quality Prediction', readme)
         self.assertIn('ADMET Prediction', readme)
         self.assertIn('The Build Lab', readme)

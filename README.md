@@ -1,5 +1,5 @@
 <!-- Generated file. Edit README.template.md and data/*.yaml instead. -->
-<p align="center"><img src="assets/hero.png" width="100%" alt="Molecular discovery scientific hero" /></p>
+<p align="center"><img src="assets/readme_main.png" width="100%" alt="Greek philosophers using laptops to study a glowing molecule and DNA helix" /></p>
 <h1 align="center">AI for Molecular Discovery</h1>
 <p align="center"><strong>Computational Biology · Deep Learning · Drug Discovery</strong></p>
 <p align="center">Building AI models to understand molecular interactions and predict molecular properties.</p>
